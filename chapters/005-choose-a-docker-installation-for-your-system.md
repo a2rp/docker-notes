@@ -49,3 +49,7 @@ Write three commands to check CLI, Compose, and Engine availability.
 ## Key takeaways
 
 Choose an installation for your OS, install from a trusted source, and distinguish the CLI from the engine it controls.
+
+## References
+
+- [Docker installation](https://docs.docker.com/get-started/get-docker/)

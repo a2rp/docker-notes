@@ -49,3 +49,7 @@ COPY . .
 ## Key takeaways
 
 Build steps form reusable layers. Put stable dependency inputs before frequently changing source, and use cache deliberately.
+
+## References
+
+- [Docker image layers](https://docs.docker.com/get-started/docker-concepts/building-images/understanding-image-layers/)

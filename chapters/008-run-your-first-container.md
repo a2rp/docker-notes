@@ -59,3 +59,7 @@ Why use `--rm` for a one-time `echo` command but not necessarily for a long-runn
 ## Key takeaways
 
 `docker run` creates and starts a container. Use `--rm` for disposable commands, names for manageable services, and port mappings to reach containerized web apps.
+
+## References
+
+- [Run a container](https://docs.docker.com/get-started/docker-concepts/the-basics/what-is-a-container/)

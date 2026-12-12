@@ -49,3 +49,7 @@ Build with `docker build -t marker-demo .` and run with `docker run --rm marker-
 ## Key takeaways
 
 `RUN` changes the image during build; `CMD` runs by default at container start. `WORKDIR` makes file paths predictable.
+
+## References
+
+- [Dockerfile RUN and WORKDIR](https://docs.docker.com/reference/dockerfile/)

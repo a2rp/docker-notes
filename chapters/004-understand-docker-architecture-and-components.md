@@ -47,3 +47,7 @@ You run `docker version` and see client information but no server information. G
 ## Key takeaways
 
 The CLI is a client, the daemon performs the work, and contexts select which engine receives commands. Verify your target engine before running destructive operations.
+
+## References
+
+- [Docker architecture](https://docs.docker.com/get-started/docker-overview/)

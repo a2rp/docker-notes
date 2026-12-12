@@ -50,3 +50,7 @@ What might happen if you choose an image that does not include the runtime your 
 ## Key takeaways
 
 `FROM` provides the starting filesystem and tools. Select a base that matches the application, prefer intentional versions, and keep image maintenance in your update process.
+
+## References
+
+- [Dockerfile FROM](https://docs.docker.com/reference/dockerfile/#from)

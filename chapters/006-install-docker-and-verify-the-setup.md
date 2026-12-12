@@ -51,3 +51,7 @@ docker version
 ## Key takeaways
 
 A working CLI does not prove the engine is running. Confirm each component and use a disposable test container before starting a project.
+
+## References
+
+- [Install Docker Engine](https://docs.docker.com/engine/install/)

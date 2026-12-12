@@ -51,3 +51,7 @@ Run with `-p 127.0.0.1:3000:3000` for local-only access.
 ## Key takeaways
 
 `EXPOSE` documents; `-p` publishes. Run application processes with the least privilege that still lets them work.
+
+## References
+
+- [Dockerfile USER and EXPOSE](https://docs.docker.com/reference/dockerfile/)

@@ -50,3 +50,7 @@ Expected output: `development / debug`.
 ## Key takeaways
 
 Runtime variables configure a container process. Keep secrets out of source control and do not treat ordinary environment variables as encrypted storage.
+
+## References
+
+- [Set environment variables](https://docs.docker.com/reference/cli/docker/container/run/)

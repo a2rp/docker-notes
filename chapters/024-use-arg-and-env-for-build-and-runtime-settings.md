@@ -45,3 +45,7 @@ Build with `--build-arg BUILD_ID=42`; run with `-e APP_MODE=test`.
 ## Key takeaways
 
 `ARG` is for build configuration; `ENV` persists into runtime. Neither is a safe place for secrets.
+
+## References
+
+- [Dockerfile ARG and ENV](https://docs.docker.com/reference/dockerfile/#arg)

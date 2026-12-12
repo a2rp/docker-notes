@@ -47,3 +47,7 @@ If `exec` reports that the container is not running, check `docker ps -a` and it
 ## Key takeaways
 
 Use logs to read the application's output and `exec` to start a separate diagnostic command. Do not assume every image contains a shell.
+
+## References
+
+- [Docker container logs](https://docs.docker.com/reference/cli/docker/container/logs/)

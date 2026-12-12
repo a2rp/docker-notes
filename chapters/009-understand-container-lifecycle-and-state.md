@@ -44,3 +44,7 @@ Run a container that prints `done`, exits successfully, and remains available fo
 ## Key takeaways
 
 Stopped is not the same as removed. `start` reuses an existing container; `run` creates a new one. The container's main process controls its running state.
+
+## References
+
+- [Docker container commands](https://docs.docker.com/reference/cli/docker/container/)

@@ -51,3 +51,7 @@ docker image ls practice/alpine
 ## Key takeaways
 
 Pull retrieves an image, tag assigns a convenient reference, and remove deletes a local reference. Select versions consciously instead of assuming `latest` is fixed.
+
+## References
+
+- [Docker images](https://docs.docker.com/reference/cli/docker/image/)

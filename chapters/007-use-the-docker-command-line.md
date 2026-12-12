@@ -55,3 +55,7 @@ Use `docker image --help` to find image subcommands, then run `docker image ls`.
 ## Key takeaways
 
 Identify the resource, action, options, and arguments. Use command help and inspect output before changing or deleting resources.
+
+## References
+
+- [Docker CLI reference](https://docs.docker.com/reference/cli/docker/)

@@ -42,3 +42,7 @@ A team wants identical test environments for a Node.js app on different develope
 ## Key takeaways
 
 Containers share a kernel; VMs run guest operating systems. Choose based on portability, isolation, operating-system needs, and operational cost.
+
+## References
+
+- [Docker concepts](https://docs.docker.com/get-started/docker-concepts/the-basics/what-is-a-container/)

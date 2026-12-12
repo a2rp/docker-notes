@@ -49,3 +49,7 @@ For `ghcr.io/acme/notes:3.4`, name each part.
 ## Key takeaways
 
 Images are reusable templates, containers are isolated instances, and registries distribute images. Store persistent data outside a container's writable layer.
+
+## References
+
+- [Docker concepts](https://docs.docker.com/get-started/docker-concepts/the-basics/what-is-a-container/)

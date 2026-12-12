@@ -45,3 +45,7 @@ Create a file that shows “Hello Docker”, build it, and run it on host port 8
 ## Key takeaways
 
 A Dockerfile is a build recipe. The build context controls which files can be used; use only the files the image needs.
+
+## References
+
+- [Dockerfile reference](https://docs.docker.com/reference/dockerfile/)

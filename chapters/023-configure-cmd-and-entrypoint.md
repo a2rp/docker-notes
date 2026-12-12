@@ -50,3 +50,7 @@ Build it as `greet`, then run `docker run --rm greet learner`. Output: `learner`
 ## Key takeaways
 
 `CMD` supplies defaults. `ENTRYPOINT` makes an executable the container's main process. Prefer exec-form arrays for predictable process and signal behavior.
+
+## References
+
+- [Dockerfile CMD and ENTRYPOINT](https://docs.docker.com/reference/dockerfile/#cmd)

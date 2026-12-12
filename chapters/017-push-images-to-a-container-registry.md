@@ -53,3 +53,7 @@ Authenticate first, and ensure the registry repository allows your account to pu
 ## Key takeaways
 
 Tag for the registry destination, authenticate safely, and treat public visibility as a deliberate choice.
+
+## References
+
+- [Push images to Docker Hub](https://docs.docker.com/docker-hub/repos/manage/hub-images/push/)

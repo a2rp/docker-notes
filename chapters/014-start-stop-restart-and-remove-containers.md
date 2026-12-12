@@ -56,3 +56,7 @@ docker run -d --name demo-v2 -p 127.0.0.1:8083:80 nginx
 ## Key takeaways
 
 Start reuses; run creates. Stop before removing. Recreate containers to adopt image changes and keep important data outside the container layer.
+
+## References
+
+- [Docker container commands](https://docs.docker.com/reference/cli/docker/container/)

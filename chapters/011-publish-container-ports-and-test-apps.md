@@ -55,3 +55,7 @@ Check with `docker ps` and open each host address.
 ## Key takeaways
 
 Port mappings use `HOST:CONTAINER`. Bind to loopback for local-only development and avoid publishing unnecessary services.
+
+## References
+
+- [Publishing and exposing ports](https://docs.docker.com/get-started/docker-concepts/running-containers/publishing-ports/)

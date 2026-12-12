@@ -45,3 +45,7 @@ Given `docker run --name hello -d -p 9000:80 nginx`, identify the name, mode, ho
 ## Key takeaways
 
 An image is a template; a container is an instance. Learn in order, practice locally, and inspect before cleaning up.
+
+## References
+
+- [Docker getting started](https://docs.docker.com/get-started/)

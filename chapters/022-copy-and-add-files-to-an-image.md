@@ -48,3 +48,7 @@ Should you use `COPY` or `ADD` to place `config.json` into `/app`?
 ## Key takeaways
 
 Use `COPY` for normal files. Understand the build context and exclude secrets and unnecessary files before building.
+
+## References
+
+- [Dockerfile COPY and ADD](https://docs.docker.com/reference/dockerfile/#copy)

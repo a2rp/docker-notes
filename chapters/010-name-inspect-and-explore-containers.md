@@ -58,3 +58,7 @@ The `-a` includes stopped containers as well.
 ## Key takeaways
 
 Name resources clearly, inspect only the details you need, and remember that a container may not include a shell.
+
+## References
+
+- [Docker inspect](https://docs.docker.com/reference/cli/docker/container/inspect/)

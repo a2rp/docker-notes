@@ -40,3 +40,7 @@ You have one stopped test container called `trial`, an image used by another run
 ## Key takeaways
 
 Prune is a deletion operation. Inspect first, protect volumes, and use targeted removal when you know exactly what should go.
+
+## References
+
+- [Prune unused Docker objects](https://docs.docker.com/engine/manage-resources/pruning/)
