@@ -47,3 +47,7 @@ Then test with a browser or HTTP client and clean up with `docker rm -f page-tes
 ## Key takeaways
 
 Test built images in disposable environments and verify startup, health, network behavior, and cleanup—not just source code.
+
+## References
+
+- [Docker getting started](https://docs.docker.com/get-started/)

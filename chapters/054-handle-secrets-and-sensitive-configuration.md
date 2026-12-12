@@ -36,3 +36,7 @@ Move `DB_PASSWORD=change-me` out of a Compose environment block and define a loc
 ## Key takeaways
 
 Keep secrets out of images, commits, logs, and shell history. Use supported secret mounts and rotate credentials after exposure.
+
+## References
+
+- [Compose secrets](https://docs.docker.com/compose/how-tos/use-secrets/)

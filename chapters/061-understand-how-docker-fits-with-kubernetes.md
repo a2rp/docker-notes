@@ -31,3 +31,7 @@ A developer builds `store-api:2.0` and pushes it to a registry. Which part creat
 ## Key takeaways
 
 Building images and orchestrating workloads are distinct. Docker-built images can flow into Kubernetes, but Compose settings need deliberate mapping to cluster concepts.
+
+## References
+
+- [Kubernetes documentation](https://kubernetes.io/docs/home/)

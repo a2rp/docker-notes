@@ -32,3 +32,7 @@ The new app image fails its health check after deployment. Name the first safe r
 ## Key takeaways
 
 Plan application and data changes separately. Preserve volumes, verify backups, use compatible migrations, and rehearse rollback before production deployment.
+
+## References
+
+- [Docker volumes](https://docs.docker.com/engine/storage/volumes/)

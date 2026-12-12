@@ -34,3 +34,7 @@ A scan flags a critical issue in the base image and offers an updated version. W
 ## Key takeaways
 
 Scan regularly, update through tested builds, trace image origin, and treat scan results as evidence to investigate rather than a guarantee.
+
+## References
+
+- [Docker Scout](https://docs.docker.com/scout/)

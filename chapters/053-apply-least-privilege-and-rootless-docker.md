@@ -44,3 +44,7 @@ If the app only reads files, add `read_only: true` to the mount definition.
 ## Key takeaways
 
 Use non-root users, narrow mounts, and minimal capabilities. Rootless mode is another layer of risk reduction, not a substitute for careful app design.
+
+## References
+
+- [Rootless mode](https://docs.docker.com/engine/security/rootless/)

@@ -50,3 +50,7 @@ docker ps
 ## Key takeaways
 
 Contexts direct Docker commands to engines. Check the target before changes, secure remote credentials, and avoid unauthenticated daemon endpoints.
+
+## References
+
+- [Docker contexts](https://docs.docker.com/engine/manage-resources/contexts/)

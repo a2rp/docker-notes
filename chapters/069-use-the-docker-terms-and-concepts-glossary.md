@@ -40,3 +40,7 @@ Explain `docker run -d --name site -p 127.0.0.1:8080:80 nginx:1.27-alpine` using
 ## Key takeaways
 
 Use the glossary to connect Docker words to actions. When unsure, inspect the command and identify the resource it changes.
+
+## References
+
+- [Docker glossary](https://docs.docker.com/glossary/)

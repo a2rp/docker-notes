@@ -39,3 +39,7 @@ Both containers are removed automatically after their commands finish.
 ## Self-check
 
 If several answers were uncertain, revisit the matching chapter and try its example. Understanding why a command is safe matters more than memorizing its flags.
+
+## References
+
+- [Docker documentation](https://docs.docker.com/)

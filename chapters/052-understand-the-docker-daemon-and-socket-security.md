@@ -38,3 +38,7 @@ Should a normal web app keep it?
 ## Key takeaways
 
 Daemon access can imply host-level power. Restrict socket access and never expose it casually to containers or networks.
+
+## References
+
+- [Docker daemon attack surface](https://docs.docker.com/engine/security/)

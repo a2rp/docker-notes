@@ -79,3 +79,7 @@ Verify with `docker ps`, `docker volume inspect challenge-data`, and `docker net
 ## Key takeaways
 
 Practice the command, explain why each option is present, and verify the resource before cleanup.
+
+## References
+
+- [Docker documentation](https://docs.docker.com/)

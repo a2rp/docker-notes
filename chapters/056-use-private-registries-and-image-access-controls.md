@@ -44,3 +44,7 @@ Authenticate first and use only an account authorized for the repository.
 ## Key takeaways
 
 Private registries control image distribution. Use scoped credentials, protect login state, and grant each build or deployment only the access it needs.
+
+## References
+
+- [Docker Hub access and repositories](https://docs.docker.com/docker-hub/repos/)

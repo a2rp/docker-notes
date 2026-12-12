@@ -65,3 +65,7 @@ Rebuild with a new tag such as `static-site:1.1`, stop and remove the old contai
 ## Key takeaways
 
 A static site can be packaged with a tiny Dockerfile. Rebuild after source changes and publish only to the host address needed for your practice.
+
+## References
+
+- [Docker Compose getting started](https://docs.docker.com/compose/gettingstarted/)

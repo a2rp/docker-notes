@@ -42,3 +42,7 @@ A service listens on port 5000 but `-p 8080:80` was used. What is the correction
 ## Key takeaways
 
 Use build output, container state, logs, and inspect data to find the cause. Prefer narrow, evidence-based fixes.
+
+## References
+
+- [Docker troubleshooting](https://docs.docker.com/engine/)

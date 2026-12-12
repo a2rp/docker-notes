@@ -35,3 +35,7 @@ To push a manifest that can serve multiple architectures, specify multiple platf
 ## Key takeaways
 
 Architecture is part of image compatibility. Use multi-platform builds when needed and test every target platform.
+
+## References
+
+- [Multi-platform builds](https://docs.docker.com/build/building/multi-platform/)

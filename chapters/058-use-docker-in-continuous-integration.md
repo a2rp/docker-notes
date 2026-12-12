@@ -44,3 +44,7 @@ Use a script appropriate to the actual application and do not publish until test
 ## Key takeaways
 
 CI makes builds repeatable. Protect credentials, test the exact image to be released, and keep artifact identity traceable.
+
+## References
+
+- [Docker build in CI](https://docs.docker.com/build/ci/)

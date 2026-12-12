@@ -27,3 +27,7 @@ A service is configured with three replicas, but one container exits. What shoul
 ## Key takeaways
 
 Orchestration manages desired service state across machines. Understand cluster security, storage, and failure behavior before deploying real workloads.
+
+## References
+
+- [Docker Swarm mode](https://docs.docker.com/engine/swarm/)

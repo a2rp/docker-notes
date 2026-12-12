@@ -57,3 +57,7 @@ worker:
 ## Key takeaways
 
 Give each service a clear role, expose only necessary ports, and use networks to express which services need to communicate.
+
+## References
+
+- [Compose file reference](https://docs.docker.com/reference/compose-file/)

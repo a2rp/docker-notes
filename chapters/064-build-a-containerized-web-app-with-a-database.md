@@ -66,3 +66,7 @@ The app should still retry connections because readiness can change after startu
 ## Key takeaways
 
 Keep the web app and database separate, use service DNS, persist database files in a volume, and treat tutorial credentials as disposable only.
+
+## References
+
+- [Docker Compose getting started](https://docs.docker.com/compose/gettingstarted/)

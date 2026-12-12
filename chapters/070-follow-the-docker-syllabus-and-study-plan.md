@@ -43,3 +43,7 @@ Build a small web app with a database using Compose. Requirements: two separate 
 ## Final checklist
 
 You are ready to continue when you can explain an image/container difference, write a basic Dockerfile, map a port, persist data, connect Compose services, read logs, protect secrets, and safely rebuild an app.
+
+## References
+
+- [Docker getting started](https://docs.docker.com/get-started/)
