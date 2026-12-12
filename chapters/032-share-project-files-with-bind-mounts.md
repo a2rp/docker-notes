@@ -43,3 +43,7 @@ Ensure `site` exists and contains an `index.html` file.
 ## Key takeaways
 
 Bind mounts expose chosen host paths. Keep them narrow, prefer read-only access when possible, and use them for workflows that need host files.
+
+## References
+
+- [Docker bind mounts](https://docs.docker.com/engine/storage/bind-mounts/)

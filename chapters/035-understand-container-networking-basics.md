@@ -48,3 +48,7 @@ docker run -d --name private-web --network lesson-net nginx
 ## Key takeaways
 
 Networks define communication paths. Use private networks for service-to-service traffic and publish only ports that host users need.
+
+## References
+
+- [Docker networking overview](https://docs.docker.com/engine/network/)

@@ -43,3 +43,7 @@ Stop and remove the Nginx Compose service and its project network while preservi
 ## Key takeaways
 
 Compose declares services as a project. `up` creates and starts; `down` removes containers and project networks. Volumes hold data beyond the container lifecycle.
+
+## References
+
+- [Docker Compose](https://docs.docker.com/compose/)

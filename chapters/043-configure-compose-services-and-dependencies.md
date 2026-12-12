@@ -69,3 +69,7 @@ services:
 ## Key takeaways
 
 Dependencies help express startup relationships. Readiness requires health checks or resilient application retry logic.
+
+## References
+
+- [Compose services](https://docs.docker.com/reference/compose-file/services/)

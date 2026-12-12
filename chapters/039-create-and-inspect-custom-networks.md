@@ -45,3 +45,7 @@ docker network inspect team-net
 ## Key takeaways
 
 Create networks around communication needs, inspect membership before changing them, and remove only networks that are no longer in use.
+
+## References
+
+- [Docker networks](https://docs.docker.com/reference/cli/docker/network/)

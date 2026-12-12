@@ -57,3 +57,7 @@ ports:
 ## Key takeaways
 
 Use substitution for configurable non-secret values. Protect secret files, avoid logging resolved configuration, and use managed secret handling for deployed systems.
+
+## References
+
+- [Compose secrets](https://docs.docker.com/compose/how-tos/use-secrets/)

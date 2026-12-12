@@ -40,3 +40,7 @@ The archive command writes into a host directory. Use a dedicated backup folder 
 ## Key takeaways
 
 Back up persistent data separately, use application-aware methods where needed, and practice a restore before an incident.
+
+## References
+
+- [Back up, restore, or migrate data volumes](https://docs.docker.com/engine/storage/volumes/#back-up-restore-or-migrate-data-volumes)

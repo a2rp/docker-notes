@@ -54,3 +54,7 @@ This works only if `wget` exists and the service answers at `/`.
 ## Key takeaways
 
 Health checks measure an application signal; restart policies react to process exits. Configure both to match the service and verify their behavior.
+
+## References
+
+- [Compose services](https://docs.docker.com/reference/compose-file/services/)

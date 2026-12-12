@@ -57,3 +57,7 @@ If YAML indentation is wrong, Compose may report a parsing error or interpret va
 ## Key takeaways
 
 A Compose file is configuration, not a shell script. Keep YAML indentation consistent and validate it before starting services.
+
+## References
+
+- [Compose file reference](https://docs.docker.com/reference/compose-file/)

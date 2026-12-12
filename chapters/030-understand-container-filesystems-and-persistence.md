@@ -39,3 +39,7 @@ Should a cache that can be recreated always use persistent storage?
 ## Key takeaways
 
 Containers are replaceable. Separate important data from the writable layer and plan backup and recovery for persistent storage.
+
+## References
+
+- [Docker storage](https://docs.docker.com/engine/storage/)

@@ -42,3 +42,7 @@ Verify with `docker port loopback-web`.
 ## Key takeaways
 
 A port mapping is an access path. Publish the minimum needed, bind local tools to loopback, and keep internal service ports private.
+
+## References
+
+- [Port publishing](https://docs.docker.com/engine/network/port-publishing/)

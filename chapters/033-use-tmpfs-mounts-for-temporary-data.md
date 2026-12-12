@@ -34,3 +34,7 @@ A build step creates intermediate cache files that are safe to regenerate. Which
 ## Key takeaways
 
 Tmpfs is for temporary data. Select storage based on the required lifetime, access pattern, host exposure, and backup needs.
+
+## References
+
+- [Docker tmpfs mounts](https://docs.docker.com/engine/storage/tmpfs/)

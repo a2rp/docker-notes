@@ -68,3 +68,7 @@ Provide the database's required configuration separately.
 ## Key takeaways
 
 Use service networks for communication and named volumes for durable data. Publish only needed ports and know whether each mount is managed storage or a host path.
+
+## References
+
+- [Compose networks and volumes](https://docs.docker.com/reference/compose-file/)

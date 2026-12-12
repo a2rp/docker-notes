@@ -45,3 +45,7 @@ If a particular environment file is intentionally safe and required in a build, 
 ## Key takeaways
 
 `.dockerignore` reduces context size and helps keep accidental files and secrets out of builds. Keep its rules aligned with the files the image actually needs.
+
+## References
+
+- [Docker build context and .dockerignore](https://docs.docker.com/build/concepts/context/#dockerignore-files)

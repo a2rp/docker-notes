@@ -44,3 +44,7 @@ If the image is large because `node_modules` from your laptop is copied, what tw
 ## Key takeaways
 
 Optimize for compatibility and maintenance as well as size. Multi-stage builds and a focused context are practical first improvements.
+
+## References
+
+- [Docker build best practices](https://docs.docker.com/build/building/best-practices/)

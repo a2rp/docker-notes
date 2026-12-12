@@ -45,3 +45,7 @@ An `api` container tries to connect to `localhost:5432`; database service is nam
 ## Key takeaways
 
 Trace the connection from client to process. Check network membership, service name, bind address, and both sides of a port mapping.
+
+## References
+
+- [Docker networking overview](https://docs.docker.com/engine/network/)

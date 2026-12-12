@@ -48,3 +48,7 @@ The database needs configuration for a real app; this command only demonstrates 
 ## Key takeaways
 
 Use user-defined bridge networks to connect related containers on one host. Name resolution works within the network; separate networks provide useful boundaries.
+
+## References
+
+- [Bridge network driver](https://docs.docker.com/engine/network/drivers/bridge/)

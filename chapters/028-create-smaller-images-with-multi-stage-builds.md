@@ -54,3 +54,7 @@ COPY --from=build /app/dist/ /usr/share/nginx/html/
 ## Key takeaways
 
 Each `FROM` starts a stage. Build with full tools, then copy only required outputs into the final runtime stage.
+
+## References
+
+- [Multi-stage builds](https://docs.docker.com/build/building/multi-stage/)

@@ -50,3 +50,7 @@ docker stats --no-stream
 ## Key takeaways
 
 Logs, events, and resource statistics answer different questions. Use them together and avoid recording sensitive values.
+
+## References
+
+- [Docker container stats](https://docs.docker.com/reference/cli/docker/container/stats/)

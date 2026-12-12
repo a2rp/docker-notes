@@ -35,3 +35,7 @@ Check it with `docker stats --no-stream small-worker`, then clean it up after te
 ## Key takeaways
 
 Set limits to protect shared hosts, measure before choosing values, and test enforcement in the environment where the container will run.
+
+## References
+
+- [Docker resource constraints](https://docs.docker.com/engine/containers/resource_constraints/)

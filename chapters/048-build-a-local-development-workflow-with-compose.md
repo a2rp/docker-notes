@@ -57,3 +57,7 @@ Should you publish the database port in this local file if only the app needs da
 ## Key takeaways
 
 Compose can give a team one repeatable local workflow. Keep data in named volumes, secrets out of commits, and dev-only ports bound narrowly.
+
+## References
+
+- [Compose getting started](https://docs.docker.com/compose/gettingstarted/)

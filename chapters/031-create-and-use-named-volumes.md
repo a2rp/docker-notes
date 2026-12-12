@@ -58,3 +58,7 @@ docker run --rm --mount source=report-data,target=/reports alpine:3.20 cat /repo
 ## Key takeaways
 
 Named volumes separate durable data from replaceable containers. Remove volumes only when their data is no longer needed and backed up.
+
+## References
+
+- [Docker volumes](https://docs.docker.com/engine/storage/volumes/)

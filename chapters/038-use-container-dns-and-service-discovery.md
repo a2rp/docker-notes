@@ -45,3 +45,7 @@ If a container is recreated and receives a different IP, why can another contain
 ## Key takeaways
 
 Use service names on shared networks. Remember that `localhost` changes meaning based on which machine or container runs the client.
+
+## References
+
+- [Docker networking overview](https://docs.docker.com/engine/network/)

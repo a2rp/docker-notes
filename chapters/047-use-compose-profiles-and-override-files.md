@@ -51,3 +51,7 @@ Start it with `docker compose --profile tools up -d`. For real database access, 
 ## Key takeaways
 
 Profiles keep optional services out of ordinary runs. Override files are merged configuration; validate the final result before starting it.
+
+## References
+
+- [Compose profiles](https://docs.docker.com/compose/how-tos/profiles/)

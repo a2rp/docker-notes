@@ -48,3 +48,7 @@ docker run -d --name inventory-v2 -p 127.0.0.1:9000:3000 inventory-api:2
 ## Key takeaways
 
 Build creates or updates an image tag; it does not replace containers. Use meaningful tags and recreate containers after a rebuild.
+
+## References
+
+- [Build Docker images](https://docs.docker.com/build/building/)
